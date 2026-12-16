@@ -10,13 +10,12 @@ Desafio de Projeto da [DIO](https://dio.me): configure o [DIO Agent](https://git
 
 ## 1. Configure o DIO Agent
 
-<img width="839" height="819" alt="image" src="https://github.com/user-attachments/assets/0624bad7-a823-4021-a0e3-c1a1952d5fc7" />
+
 
 
 ## 2. Estudar
 
-<img width="1552" height="1017" alt="image" src="https://github.com/user-attachments/assets/b78921e4-16e7-4ac9-9965-8fab97d306fc" />
-<img width="851" height="616" alt="image" src="https://github.com/user-attachments/assets/2b1ddf8e-7aab-49cb-8b50-0f4536ad9d78" />
+
 
 
 ```
@@ -69,11 +68,12 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="839" height="819" alt="image" src="https://github.com/user-attachments/assets/0624bad7-a823-4021-a0e3-c1a1952d5fc7" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1552" height="1017" alt="image" src="https://github.com/user-attachments/assets/b78921e4-16e7-4ac9-9965-8fab97d306fc" />
+<img width="851" height="616" alt="image" src="https://github.com/user-attachments/assets/2b1ddf8e-7aab-49cb-8b50-0f4536ad9d78" />
 
 ### Praticar
 
