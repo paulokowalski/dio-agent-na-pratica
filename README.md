@@ -15,11 +15,10 @@ Desafio de Projeto da [DIO](https://dio.me): configure o [DIO Agent](https://git
 
 ## 2. Estudar
 
-Troque o conceito pelo que você quer entender:
+<img width="1552" height="1017" alt="image" src="https://github.com/user-attachments/assets/b78921e4-16e7-4ac9-9965-8fab97d306fc" />
+<img width="851" height="616" alt="image" src="https://github.com/user-attachments/assets/2b1ddf8e-7aab-49cb-8b50-0f4536ad9d78" />
 
-```
-Me explica o que é uma skill de um agente de IA.
-Meu nível: uso IA no dia a dia, mas nunca configurei um agente.
+
 ```
 
 ## 3. Praticar
