@@ -13,14 +13,20 @@ Desafio de Projeto da [DIO](https://dio.me): configure o [DIO Agent](https://git
 Instale um harness. Recomendamos o Google Antigravity, mas qualquer um da lista do DIO Agent funciona.
 Baixe o DIO Agent em Code, Download ZIP, e extraia.
 No harness, abra a pasta que tem o arquivo AGENTS.md e mande:
+
+```
 Oi!
 Quem é você e como pode me ajudar nos meus estudos na DIO?
 Se ele se apresentar como DIO Agent, está tudo certo.
+
+```
 
 
 ## 2. Estudar
 
 Troque o conceito pelo que você quer entender:
+
+```
 
 Me explica o que é uma skill de um agente de IA.
 Meu nível: uso IA no dia a dia, mas nunca configurei um agente.
