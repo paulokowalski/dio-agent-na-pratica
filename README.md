@@ -10,16 +10,8 @@ Desafio de Projeto da [DIO](https://dio.me): configure o [DIO Agent](https://git
 
 ## 1. Configure o DIO Agent
 
-- Instale um harness. Recomendamos o [Google Antigravity](https://antigravity.google/docs), mas qualquer um [da lista do DIO Agent](https://github.com/digitalinnovationone/dio-agent#-comece-em-3-passos) funciona.
-- Baixe o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) em **Code**, **Download ZIP**, e extraia.
-- No harness, abra a pasta que tem o arquivo `AGENTS.md` e mande:
+<img width="839" height="819" alt="image" src="https://github.com/user-attachments/assets/0624bad7-a823-4021-a0e3-c1a1952d5fc7" />
 
-```
-Oi!
-Quem é você e como pode me ajudar nos meus estudos na DIO?
-```
-
-Se ele se apresentar como DIO Agent, está tudo certo.
 
 ## 2. Estudar
 
